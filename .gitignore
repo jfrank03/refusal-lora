@@ -1,0 +1,25 @@
+# Claude
+Claude.local.md
+
+# Generated artifacts
+data/*
+results/*
+
+# Environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+
+# Secrets (e.g. Hugging Face tokens)
+.env
+
+# macOS (Maggie loves you)
+.DS_Store
+
+# Saved directions / adapters
+*.pt
